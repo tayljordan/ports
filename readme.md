@@ -8,7 +8,7 @@
 ![Last Updated](https://img.shields.io/badge/updated-2026-lightgrey?style=flat-square)
 ![Format](https://img.shields.io/badge/format-JSON-informational?style=flat-square)
 
-This repository contains a JSON dataset of **5,410 worldwide maritime ports and points of interest (POIs)** sourced in part from **National Geospatial-Intelligence Agency Publication 150 (World Port Index, 2019 edition)**. Fields include location, depth soundings, tidal range, entrance restrictions, vessel size, and more.
+This repository contains a JSON dataset of 5,410 worldwide maritime ports sourced **in part** from National Geospatial-Intelligence Agency Publication 150 (World Port Index, 2019 edition). Fields include location, depth soundings, tidal range, entrance restrictions, vessel size, and more.
 
 ![World Map of Maritime Ports](static/map.png)
 
